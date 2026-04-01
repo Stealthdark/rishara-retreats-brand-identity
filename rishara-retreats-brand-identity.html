@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishara Retreats — Brand Identity System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Raleway:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:#2D7A6B;--teal-l:#4FAF9A;--teal-p:#8DD5C5;
+  --gold:#C9A227;--gold-l:#F0CB5A;--gold-p:#F7E4A0;
+  --black:#0F1410;--nbk:#1A2018;--cream:#FAF5E8;
+  --indigo:#2B3560;
+}
+body{font-family:'Raleway',sans-serif;background:var(--black);color:white;margin:0;padding:0}
+.wrap{max-width:1200px;margin:0 auto;padding:48px 32px 80px}
+
+/* ── HEADER ── */
+.pg-head{text-align:center;margin-bottom:48px;padding-bottom:32px;border-bottom:.5px solid rgba(201,162,39,.15)}
+.pg-sup{font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:rgba(201,162,39,.45);margin-bottom:10px}
+.pg-title{font-family:'Cinzel Decorative',serif;font-size:32px;font-weight:700;background:linear-gradient(135deg,#F7E4A0,#F0CB5A,#C9A227,#8B6E10);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:6px}
+.pg-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:var(--teal-p);letter-spacing:.15em}
+
+/* ── SECTION LABEL ── */
+.slbl{font-size:9px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px;margin:40px 0 18px}
+.slbl::before,.slbl::after{content:'';flex:1;height:.5px;background:rgba(201,162,39,.2)}
+
+/* ── HERO ── */
+.hero{background:radial-gradient(ellipse at 50% 20%,#1a3a30 0%,#0d1f18 50%,#060e07 100%);border:1px solid rgba(201,162,39,.2);border-radius:20px;padding:70px 40px 52px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 15% 85%,rgba(45,122,107,.09),transparent 50%),radial-gradient(circle at 85% 15%,rgba(201,162,39,.06),transparent 50%);pointer-events:none}
+.tagline-main{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;font-weight:300;letter-spacing:.2em;color:var(--teal-p);margin-top:18px;text-transform:uppercase}
+
+/* ── VARIANT GRID ── */
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.vcard{border-radius:14px;padding:36px 20px 20px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.vc-dark{background:radial-gradient(ellipse at 50% 0%,#1d3528,#0d1a14);border:1px solid rgba(201,162,39,.16)}
+.vc-cream{background:radial-gradient(ellipse at 50% 0%,#f5edd8,#e8d9b8);border:1px solid rgba(139,69,19,.2)}
+.vc-teal{background:radial-gradient(ellipse at 50% 0%,#2D7A6B,#1a4d40);border:1px solid rgba(240,203,90,.22)}
+.flbl{font-size:8px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;opacity:.4}
+.flbl-dk{color:#5a4010;opacity:.6}
+
+/* ── ICON ROW ── */
+.irow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.icard{border-radius:12px;padding:24px 12px 16px;display:flex;flex-direction:column;align-items:center;gap:12px;border:1px solid rgba(201,162,39,.13)}
+
+/* ── PALETTE ── */
+.pal{display:grid;grid-template-columns:repeat(6,1fr);border-radius:14px;overflow:hidden;height:90px;border:1px solid rgba(255,255,255,.07)}
+.sw{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:10px;gap:2px}
+.swn{font-size:8px;font-weight:600;letter-spacing:.06em}
+.swh{font-size:7px;opacity:.6;font-family:monospace}
+
+/* ── TAGLINE ── */
+.tlpanel{background:#111a12;border:1px solid rgba(201,162,39,.14);border-radius:14px;padding:28px 24px}
+.tlopts{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.tlo{padding:16px 20px;border-radius:10px;border:.5px solid rgba(201,162,39,.14);background:rgba(0,0,0,.2)}
+.tlo-rec{border-color:rgba(201,162,39,.38)!important;background:rgba(201,162,39,.07)!important}
+.tlm{font-family:'Cinzel',serif;font-size:15px;font-weight:600;letter-spacing:.13em;color:var(--gold-l);text-transform:uppercase}
+.tls{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:12.5px;color:rgba(255,255,255,.4);margin-top:4px;letter-spacing:.08em}
+.tlr{display:inline-block;font-size:7.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--gold);color:var(--black);padding:3px 10px;border-radius:12px;margin-top:7px}
+
+/* ── TYPOGRAPHY ── */
+.typanel{background:#111a12;border:1px solid rgba(201,162,39,.13);border-radius:14px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.tymeta{font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.28);margin-top:6px}
+
+/* ── USAGE ── */
+.ugrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ucard{border-radius:12px;padding:20px;background:#111a12;border:1px solid rgba(255,255,255,.06)}
+.utitle{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:var(--teal-p);font-weight:600;margin-bottom:8px}
+.udesc{font-size:9px;color:rgba(255,255,255,.4);line-height:1.85}
+
+/* ── FOOTER ── */
+.foot{text-align:center;margin-top:60px;padding-top:28px;border-top:.5px solid rgba(201,162,39,.12)}
+.foot-txt{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- PAGE HEADER -->
+<div class="pg-head">
+  <div class="pg-sup">Brand Identity System · 2026</div>
+  <div class="pg-title">Rishara Retreats</div>
+  <div class="pg-sub">Where the Wild Meets the Sacred</div>
+</div>
+
+<!-- 01 PRIMARY LOGO -->
+<div class="slbl">01 · Primary Logo — Dark Background</div>
+<div class="hero">
+<svg width="100%" viewBox="0 0 700 340" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="gg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F7E4A0"/><stop offset="40%" stop-color="#F0CB5A"/><stop offset="72%" stop-color="#C9A227"/><stop offset="100%" stop-color="#8B6E10"/></linearGradient>
+<linearGradient id="tg" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#8DD5C5"/><stop offset="100%" stop-color="#2D7A6B"/></linearGradient>
+<linearGradient id="gh" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C9A227"/><stop offset="50%" stop-color="#F0CB5A"/><stop offset="100%" stop-color="#C9A227"/></linearGradient>
+<filter id="gl"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<!-- Mandala emblem -->
+<g transform="translate(350,148)">
+<!-- Outer ring petals -->
+<g opacity=".42">
+<ellipse cx="0" cy="-68" rx="6" ry="15" fill="url(#gg)" transform="rotate(0)"/>
+<ellipse cx="0" cy="-68" rx="6" ry="15" fill="url(#gg)" transform="rotate(45)"/>
+<ellipse cx="0" cy="-68" rx="6" ry="15" fill="url(#gg)" transform="rotate(90)"/>
+<ellipse cx="0" cy="-68" rx="6" ry="15" fill="url(#gg)" transform="rotate(135)"/>
+<ellipse cx="0" cy="-68" rx="6" ry="15" fill="url(#gg)" transform="rotate(180)"/>
+<ellipse cx="0" cy="-68" rx="6" ry="15" fill="url(#gg)" transform="rotate(225)"/>
+<ellipse cx="0" cy="-68" rx="6" ry="15" fill="url(#gg)" transform="rotate(270)"/>
+<ellipse cx="0" cy="-68" rx="6" ry="15" fill="url(#gg)" transform="rotate(315)"/>
+</g>
+<!-- Outer ring -->
+<circle cx="0" cy="0" r="60" fill="none" stroke="url(#gh)" stroke-width=".6" opacity=".32"/>
+<circle cx="0" cy="0" r="62" fill="none" stroke="url(#gh)" stroke-width=".3" opacity=".18"/>
+<!-- Tick marks -->
+<g stroke="#C9A227" stroke-width="1.2" opacity=".4">
+<line x1="0" y1="-60" x2="0" y2="-53" transform="rotate(0)"/>
+<line x1="0" y1="-60" x2="0" y2="-55" transform="rotate(45)"/>
+<line x1="0" y1="-60" x2="0" y2="-53" transform="rotate(90)"/>
+<line x1="0" y1="-60" x2="0" y2="-55" transform="rotate(135)"/>
+<line x1="0" y1="-60" x2="0" y2="-53" transform="rotate(180)"/>
+<line x1="0" y1="-60" x2="0" y2="-55" transform="rotate(225)"/>
+<line x1="0" y1="-60" x2="0" y2="-53" transform="rotate(270)"/>
+<line x1="0" y1="-60" x2="0" y2="-55" transform="rotate(315)"/>
+</g>
+<!-- Mid lotus petals -->
+<g opacity=".9">
+<ellipse cx="0" cy="-36" rx="8" ry="18" fill="none" stroke="url(#gg)" stroke-width="1.1" transform="rotate(0)"/>
+<ellipse cx="0" cy="-36" rx="8" ry="18" fill="none" stroke="url(#gg)" stroke-width="1.1" transform="rotate(45)"/>
+<ellipse cx="0" cy="-36" rx="8" ry="18" fill="none" stroke="url(#gg)" stroke-width="1.1" transform="rotate(90)"/>
+<ellipse cx="0" cy="-36" rx="8" ry="18" fill="none" stroke="url(#gg)" stroke-width="1.1" transform="rotate(135)"/>
+<ellipse cx="0" cy="-36" rx="8" ry="18" fill="none" stroke="url(#gg)" stroke-width="1.1" transform="rotate(180)"/>
+<ellipse cx="0" cy="-36" rx="8" ry="18" fill="none" stroke="url(#gg)" stroke-width="1.1" transform="rotate(225)"/>
+<ellipse cx="0" cy="-36" rx="8" ry="18" fill="none" stroke="url(#gg)" stroke-width="1.1" transform="rotate(270)"/>
+<ellipse cx="0" cy="-36" rx="8" ry="18" fill="none" stroke="url(#gg)" stroke-width="1.1" transform="rotate(315)"/>
+</g>
+<!-- Inner ring -->
+<circle cx="0" cy="0" r="22" fill="none" stroke="url(#gh)" stroke-width=".8" opacity=".48"/>
+<!-- Mountains -->
+<polygon points="-17,-19 0,-36 17,-19" fill="url(#tg)" opacity=".62"/>
+<polygon points="-21,-11 -8,-27 2,-11" fill="url(#tg)" opacity=".9"/>
+<polygon points="-2,-11 10,-25 22,-11" fill="url(#tg)" opacity=".9"/>
+<!-- Snow caps -->
+<polygon points="-2.5,-30 0,-36 2.5,-30" fill="white" opacity=".7"/>
+<polygon points="-12,-22 -8,-27 -4,-22" fill="white" opacity=".55"/>
+<polygon points="8,-21 10,-25 13,-21" fill="white" opacity=".55"/>
+<!-- River line -->
+<path d="M-21,-11 Q-10,-8.5 0,-9.5 Q10,-8.5 21,-11" fill="none" stroke="url(#tg)" stroke-width="1.4"/>
+<!-- Centre dot -->
+<circle cx="0" cy="0" r="3.5" fill="url(#gg)"/>
+<circle cx="0" cy="0" r="1.4" fill="#060e07"/>
+</g>
+<!-- WORDMARK -->
+<text x="350" y="256" font-family="'Cinzel Decorative',serif" font-size="56" font-weight="700" fill="url(#gg)" text-anchor="middle" letter-spacing="9" filter="url(#gl)">RISHARA</text>
+<text x="350" y="282" font-family="'Cinzel',serif" font-size="15" font-weight="400" fill="url(#tg)" text-anchor="middle" letter-spacing="16">RETREATS</text>
+<!-- Flanking lines -->
+<line x1="80" y1="271" x2="210" y2="271" stroke="url(#gh)" stroke-width=".7" opacity=".3"/>
+<line x1="490" y1="271" x2="620" y2="271" stroke="url(#gh)" stroke-width=".7" opacity=".3"/>
+<polygon points="350,267 354,271 350,275 346,271" fill="#C9A227" opacity=".5"/>
+<!-- Tagline -->
+<text x="350" y="316" font-family="'Cormorant Garamond',serif" font-size="13.5" font-style="italic" font-weight="300" fill="#8DD5C5" text-anchor="middle" letter-spacing="4.5" opacity=".82">Where the Wild Meets the Sacred</text>
+<line x1="200" y1="328" x2="500" y2="328" stroke="#C9A227" stroke-width=".4" opacity=".22"/>
+</svg>
+</div>
+
+<!-- 02 VARIANTS -->
+<div class="slbl">02 · Logo Variants</div>
+<div class="vgrid">
+
+<!-- Light / Print -->
+<div class="vcard vc-cream">
+<svg viewBox="0 0 300 220" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#8B6E10"/><stop offset="100%" stop-color="#C9A227"/></linearGradient></defs>
+<g transform="translate(150,95)">
+<g opacity=".38"><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#8B6E10" transform="rotate(0)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#8B6E10" transform="rotate(45)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#8B6E10" transform="rotate(90)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#8B6E10" transform="rotate(135)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#8B6E10" transform="rotate(180)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#8B6E10" transform="rotate(225)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#8B6E10" transform="rotate(270)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#8B6E10" transform="rotate(315)"/></g>
+<g opacity=".78"><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#8B6E10" stroke-width=".9" transform="rotate(0)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#8B6E10" stroke-width=".9" transform="rotate(45)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#8B6E10" stroke-width=".9" transform="rotate(90)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#8B6E10" stroke-width=".9" transform="rotate(135)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#8B6E10" stroke-width=".9" transform="rotate(180)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#8B6E10" stroke-width=".9" transform="rotate(225)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#8B6E10" stroke-width=".9" transform="rotate(270)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#8B6E10" stroke-width=".9" transform="rotate(315)"/></g>
+<circle cx="0" cy="0" r="16" fill="none" stroke="#8B6E10" stroke-width=".5" opacity=".3"/>
+<polygon points="-9,-10 0,-20 9,-10" fill="#2D7A6B" opacity=".62"/>
+<polygon points="-12,-6 -5,-15 1,-6" fill="#2D7A6B" opacity=".9"/>
+<polygon points="-1,-6 6,-14 12,-6" fill="#2D7A6B" opacity=".9"/>
+<polygon points="-1.5,-17 0,-20 1.5,-17" fill="white" opacity=".5"/>
+<circle cx="0" cy="0" r="2.5" fill="#8B6E10"/>
+</g>
+<text x="150" y="153" font-family="'Cinzel Decorative',serif" font-size="24" font-weight="700" fill="url(#gd)" text-anchor="middle" letter-spacing="3">RISHARA</text>
+<text x="150" y="168" font-family="'Cinzel',serif" font-size="7.5" fill="#2D7A6B" text-anchor="middle" letter-spacing="6.5">RETREATS</text>
+<line x1="58" y1="162" x2="118" y2="162" stroke="#8B6E10" stroke-width=".4" opacity=".28"/>
+<line x1="182" y1="162" x2="242" y2="162" stroke="#8B6E10" stroke-width=".4" opacity=".28"/>
+<text x="150" y="186" font-family="'Cormorant Garamond',serif" font-size="9" font-style="italic" fill="#2D7A6B" text-anchor="middle" letter-spacing="1.8" opacity=".72">Where the Wild Meets the Sacred</text>
+</svg>
+<div class="flbl flbl-dk">Light / Print Version</div>
+</div>
+
+<!-- Teal -->
+<div class="vcard vc-teal">
+<svg viewBox="0 0 300 220" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gw" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F7E4A0"/><stop offset="50%" stop-color="#F0CB5A"/><stop offset="100%" stop-color="#F7E4A0"/></linearGradient></defs>
+<g transform="translate(150,95)">
+<g opacity=".44"><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#F0CB5A" transform="rotate(0)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#F0CB5A" transform="rotate(45)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#F0CB5A" transform="rotate(90)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#F0CB5A" transform="rotate(135)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#F0CB5A" transform="rotate(180)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#F0CB5A" transform="rotate(225)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#F0CB5A" transform="rotate(270)"/><ellipse cx="0" cy="-38" rx="4" ry="10" fill="#F0CB5A" transform="rotate(315)"/></g>
+<g opacity=".88"><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#F0CB5A" stroke-width=".9" transform="rotate(0)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#F0CB5A" stroke-width=".9" transform="rotate(45)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#F0CB5A" stroke-width=".9" transform="rotate(90)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#F0CB5A" stroke-width=".9" transform="rotate(135)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#F0CB5A" stroke-width=".9" transform="rotate(180)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#F0CB5A" stroke-width=".9" transform="rotate(225)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#F0CB5A" stroke-width=".9" transform="rotate(270)"/><ellipse cx="0" cy="-24" rx="6" ry="13" fill="none" stroke="#F0CB5A" stroke-width=".9" transform="rotate(315)"/></g>
+<circle cx="0" cy="0" r="16" fill="none" stroke="#F0CB5A" stroke-width=".5" opacity=".38"/>
+<polygon points="-9,-10 0,-20 9,-10" fill="white" opacity=".42"/>
+<polygon points="-12,-6 -5,-15 1,-6" fill="white" opacity=".92"/>
+<polygon points="-1,-6 6,-14 12,-6" fill="white" opacity=".92"/>
+<polygon points="-1.5,-17 0,-20 1.5,-17" fill="white"/>
+<circle cx="0" cy="0" r="2.5" fill="#F0CB5A"/>
+</g>
+<text x="150" y="153" font-family="'Cinzel Decorative',serif" font-size="24" font-weight="700" fill="url(#gw)" text-anchor="middle" letter-spacing="3">RISHARA</text>
+<text x="150" y="168" font-family="'Cinzel',serif" font-size="7.5" fill="rgba(255,255,255,.72)" text-anchor="middle" letter-spacing="6.5">RETREATS</text>
+<line x1="58" y1="162" x2="118" y2="162" stroke="#F0CB5A" stroke-width=".4" opacity=".32"/>
+<line x1="182" y1="162" x2="242" y2="162" stroke="#F0CB5A" stroke-width=".4" opacity=".32"/>
+<text x="150" y="186" font-family="'Cormorant Garamond',serif" font-size="9" font-style="italic" fill="rgba(255,255,255,.52)" text-anchor="middle" letter-spacing="1.8">Where the Wild Meets the Sacred</text>
+</svg>
+<div class="flbl">Teal / Branded Version</div>
+</div>
+
+<!-- Horizontal -->
+<div class="vcard" style="background:#08100a;border:1px solid rgba(255,255,255,.07);">
+<svg viewBox="0 0 300 130" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gh3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0CB5A"/><stop offset="100%" stop-color="#C9A227"/></linearGradient></defs>
+<g transform="translate(52,65)">
+<g opacity=".44"><ellipse cx="0" cy="-26" rx="3" ry="8" fill="#C9A227" transform="rotate(0)"/><ellipse cx="0" cy="-26" rx="3" ry="8" fill="#C9A227" transform="rotate(45)"/><ellipse cx="0" cy="-26" rx="3" ry="8" fill="#C9A227" transform="rotate(90)"/><ellipse cx="0" cy="-26" rx="3" ry="8" fill="#C9A227" transform="rotate(135)"/><ellipse cx="0" cy="-26" rx="3" ry="8" fill="#C9A227" transform="rotate(180)"/><ellipse cx="0" cy="-26" rx="3" ry="8" fill="#C9A227" transform="rotate(225)"/><ellipse cx="0" cy="-26" rx="3" ry="8" fill="#C9A227" transform="rotate(270)"/><ellipse cx="0" cy="-26" rx="3" ry="8" fill="#C9A227" transform="rotate(315)"/></g>
+<g opacity=".82"><ellipse cx="0" cy="-16" rx="5" ry="10.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(0)"/><ellipse cx="0" cy="-16" rx="5" ry="10.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(45)"/><ellipse cx="0" cy="-16" rx="5" ry="10.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(90)"/><ellipse cx="0" cy="-16" rx="5" ry="10.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(135)"/><ellipse cx="0" cy="-16" rx="5" ry="10.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(180)"/><ellipse cx="0" cy="-16" rx="5" ry="10.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(225)"/><ellipse cx="0" cy="-16" rx="5" ry="10.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(270)"/><ellipse cx="0" cy="-16" rx="5" ry="10.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(315)"/></g>
+<polygon points="-7,-7 0,-15 7,-7" fill="#4FAF9A" opacity=".62"/>
+<polygon points="-9,-4 -3,-11 1,-4" fill="#4FAF9A" opacity=".9"/>
+<polygon points="-1,-4 4,-10 10,-4" fill="#4FAF9A" opacity=".9"/>
+<circle cx="0" cy="0" r="2.5" fill="#C9A227"/>
+</g>
+<line x1="88" y1="32" x2="88" y2="98" stroke="#C9A227" stroke-width=".5" opacity=".16"/>
+<text x="104" y="60" font-family="'Cinzel Decorative',serif" font-size="22" font-weight="700" fill="url(#gh3)" letter-spacing="2.5">RISHARA</text>
+<text x="105" y="75" font-family="'Cinzel',serif" font-size="8" fill="#4FAF9A" letter-spacing="6">RETREATS</text>
+<text x="105" y="90" font-family="'Cormorant Garamond',serif" font-size="8.5" font-style="italic" fill="rgba(141,213,197,.48)" letter-spacing="1.5">Where the Wild Meets the Sacred</text>
+</svg>
+<div class="flbl">Horizontal Lockup</div>
+</div>
+
+</div><!-- /vgrid -->
+
+<!-- 03 ICON FORMATS -->
+<div class="slbl">03 · Icon / Badge / Stamp Formats</div>
+<div class="irow">
+
+<!-- Circular badge -->
+<div class="icard" style="background:#0d1a14;">
+<svg viewBox="0 0 110 110" width="110" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gbg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0CB5A"/><stop offset="100%" stop-color="#C9A227"/></linearGradient></defs>
+<circle cx="55" cy="55" r="52" fill="#0d1a14" stroke="url(#gbg)" stroke-width="1.5"/>
+<circle cx="55" cy="55" r="46" fill="none" stroke="#C9A227" stroke-width=".35" opacity=".28"/>
+<g transform="translate(55,46)">
+<g opacity=".42"><ellipse cx="0" cy="-24" rx="3.2" ry="8" fill="#C9A227" transform="rotate(0)"/><ellipse cx="0" cy="-24" rx="3.2" ry="8" fill="#C9A227" transform="rotate(45)"/><ellipse cx="0" cy="-24" rx="3.2" ry="8" fill="#C9A227" transform="rotate(90)"/><ellipse cx="0" cy="-24" rx="3.2" ry="8" fill="#C9A227" transform="rotate(135)"/><ellipse cx="0" cy="-24" rx="3.2" ry="8" fill="#C9A227" transform="rotate(180)"/><ellipse cx="0" cy="-24" rx="3.2" ry="8" fill="#C9A227" transform="rotate(225)"/><ellipse cx="0" cy="-24" rx="3.2" ry="8" fill="#C9A227" transform="rotate(270)"/><ellipse cx="0" cy="-24" rx="3.2" ry="8" fill="#C9A227" transform="rotate(315)"/></g>
+<g opacity=".88"><ellipse cx="0" cy="-16" rx="4.5" ry="9.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(0)"/><ellipse cx="0" cy="-16" rx="4.5" ry="9.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(45)"/><ellipse cx="0" cy="-16" rx="4.5" ry="9.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(90)"/><ellipse cx="0" cy="-16" rx="4.5" ry="9.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(135)"/><ellipse cx="0" cy="-16" rx="4.5" ry="9.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(180)"/><ellipse cx="0" cy="-16" rx="4.5" ry="9.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(225)"/><ellipse cx="0" cy="-16" rx="4.5" ry="9.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(270)"/><ellipse cx="0" cy="-16" rx="4.5" ry="9.5" fill="none" stroke="#C9A227" stroke-width=".9" transform="rotate(315)"/></g>
+<polygon points="-7,-7 0,-16 7,-7" fill="#4FAF9A" opacity=".62"/>
+<polygon points="-9,-4 -3,-11 1,-4" fill="#4FAF9A"/><polygon points="-1,-4 4,-10 10,-4" fill="#4FAF9A"/>
+<polygon points="-1.5,-13 0,-16 1.5,-13" fill="white" opacity=".65"/>
+<circle cx="0" cy="0" r="2.8" fill="#C9A227"/><circle cx="0" cy="0" r="1.1" fill="#0d1a14"/>
+</g>
+<path id="ta" d="M14,55 A41,41 0 0,1 96,55" fill="none"/>
+<text font-family="'Cinzel',serif" font-size="8.5" fill="#C9A227" letter-spacing="3.8"><textPath href="#ta" startOffset="4%">RISHARA · RETREATS</textPath></text>
+<path id="ba" d="M16,67 A41,41 0 0,0 94,67" fill="none"/>
+<text font-family="'Cormorant Garamond',serif" font-size="8" fill="#4FAF9A" letter-spacing="2" font-style="italic"><textPath href="#ba" startOffset="13%">Rishikesh, India</textPath></text>
+</svg>
+<div class="flbl" style="font-size:8px;">Circular Badge</div>
+</div>
+
+<!-- App icon square -->
+<div class="icard" style="background:#111a12;">
+<svg viewBox="0 0 100 100" width="100" xmlns="http://www.w3.org/2000/svg">
+<rect width="100" height="100" rx="22" fill="#1d3528"/>
+<rect x="2.5" y="2.5" width="95" height="95" rx="20" fill="none" stroke="#C9A227" stroke-width="1" opacity=".44"/>
+<g transform="translate(50,38)">
+<g opacity=".42"><ellipse cx="0" cy="-22" rx="3" ry="7.5" fill="#C9A227" transform="rotate(0)"/><ellipse cx="0" cy="-22" rx="3" ry="7.5" fill="#C9A227" transform="rotate(45)"/><ellipse cx="0" cy="-22" rx="3" ry="7.5" fill="#C9A227" transform="rotate(90)"/><ellipse cx="0" cy="-22" rx="3" ry="7.5" fill="#C9A227" transform="rotate(135)"/><ellipse cx="0" cy="-22" rx="3" ry="7.5" fill="#C9A227" transform="rotate(180)"/><ellipse cx="0" cy="-22" rx="3" ry="7.5" fill="#C9A227" transform="rotate(225)"/><ellipse cx="0" cy="-22" rx="3" ry="7.5" fill="#C9A227" transform="rotate(270)"/><ellipse cx="0" cy="-22" rx="3" ry="7.5" fill="#C9A227" transform="rotate(315)"/></g>
+<g opacity=".9"><ellipse cx="0" cy="-14" rx="5" ry="10" fill="none" stroke="#C9A227" stroke-width="1" transform="rotate(0)"/><ellipse cx="0" cy="-14" rx="5" ry="10" fill="none" stroke="#C9A227" stroke-width="1" transform="rotate(45)"/><ellipse cx="0" cy="-14" rx="5" ry="10" fill="none" stroke="#C9A227" stroke-width="1" transform="rotate(90)"/><ellipse cx="0" cy="-14" rx="5" ry="10" fill="none" stroke="#C9A227" stroke-width="1" transform="rotate(135)"/><ellipse cx="0" cy="-14" rx="5" ry="10" fill="none" stroke="#C9A227" stroke-width="1" transform="rotate(180)"/><ellipse cx="0" cy="-14" rx="5" ry="10" fill="none" stroke="#C9A227" stroke-width="1" transform="rotate(225)"/><ellipse cx="0" cy="-14" rx="5" ry="10" fill="none" stroke="#C9A227" stroke-width="1" transform="rotate(270)"/><ellipse cx="0" cy="-14" rx="5" ry="10" fill="none" stroke="#C9A227" stroke-width="1" transform="rotate(315)"/></g>
+<polygon points="-7,-7 0,-15 7,-7" fill="#4FAF9A" opacity=".62"/>
+<polygon points="-9,-4 -3,-11 1,-4" fill="#4FAF9A" opacity=".9"/>
+<polygon points="-1,-4 4,-10 10,-4" fill="#4FAF9A" opacity=".9"/>
+<polygon points="-1.5,-12.5 0,-15 1.5,-12.5" fill="white" opacity=".6"/>
+<circle cx="0" cy="0" r="3" fill="#C9A227"/><circle cx="0" cy="0" r="1.2" fill="#1d3528"/>
+</g>
+<text x="50" y="70" font-family="'Cinzel Decorative',serif" font-size="11" font-weight="700" fill="#F0CB5A" text-anchor="middle" letter-spacing="2">RISHARA</text>
+<text x="50" y="82" font-family="'Cinzel',serif" font-size="6" fill="#4FAF9A" text-anchor="middle" letter-spacing="3.5">RETREATS</text>
+</svg>
+<div class="flbl" style="font-size:8px;">App Icon</div>
+</div>
+
+<!-- Mark only -->
+<div class="icard" style="background:#1a2018;">
+<svg viewBox="0 0 90 90" width="90" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gmo" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F0CB5A"/><stop offset="100%" stop-color="#C9A227"/></linearGradient></defs>
+<g transform="translate(45,45)">
+<g opacity=".42"><ellipse cx="0" cy="-32" rx="4" ry="10" fill="url(#gmo)" transform="rotate(0)"/><ellipse cx="0" cy="-32" rx="4" ry="10" fill="url(#gmo)" transform="rotate(45)"/><ellipse cx="0" cy="-32" rx="4" ry="10" fill="url(#gmo)" transform="rotate(90)"/><ellipse cx="0" cy="-32" rx="4" ry="10" fill="url(#gmo)" transform="rotate(135)"/><ellipse cx="0" cy="-32" rx="4" ry="10" fill="url(#gmo)" transform="rotate(180)"/><ellipse cx="0" cy="-32" rx="4" ry="10" fill="url(#gmo)" transform="rotate(225)"/><ellipse cx="0" cy="-32" rx="4" ry="10" fill="url(#gmo)" transform="rotate(270)"/><ellipse cx="0" cy="-32" rx="4" ry="10" fill="url(#gmo)" transform="rotate(315)"/></g>
+<g opacity=".9"><ellipse cx="0" cy="-21" rx="6.5" ry="13" fill="none" stroke="url(#gmo)" stroke-width="1" transform="rotate(0)"/><ellipse cx="0" cy="-21" rx="6.5" ry="13" fill="none" stroke="url(#gmo)" stroke-width="1" transform="rotate(45)"/><ellipse cx="0" cy="-21" rx="6.5" ry="13" fill="none" stroke="url(#gmo)" stroke-width="1" transform="rotate(90)"/><ellipse cx="0" cy="-21" rx="6.5" ry="13" fill="none" stroke="url(#gmo)" stroke-width="1" transform="rotate(135)"/><ellipse cx="0" cy="-21" rx="6.5" ry="13" fill="none" stroke="url(#gmo)" stroke-width="1" transform="rotate(180)"/><ellipse cx="0" cy="-21" rx="6.5" ry="13" fill="none" stroke="url(#gmo)" stroke-width="1" transform="rotate(225)"/><ellipse cx="0" cy="-21" rx="6.5" ry="13" fill="none" stroke="url(#gmo)" stroke-width="1" transform="rotate(270)"/><ellipse cx="0" cy="-21" rx="6.5" ry="13" fill="none" stroke="url(#gmo)" stroke-width="1" transform="rotate(315)"/></g>
+<circle cx="0" cy="0" r="24" fill="none" stroke="url(#gmo)" stroke-width=".6" opacity=".3"/>
+<polygon points="-10,-12 0,-24 10,-12" fill="#4FAF9A" opacity=".6"/>
+<polygon points="-13,-7 -5,-18 2,-7" fill="#4FAF9A" opacity=".9"/>
+<polygon points="-2,-7 6,-17 14,-7" fill="#4FAF9A" opacity=".9"/>
+<polygon points="-2,-20.5 0,-24 2,-20.5" fill="white" opacity=".65"/>
+<path d="M-13,-7 Q-6,-5 0,-6 Q6,-5 13,-7" fill="none" stroke="#4FAF9A" stroke-width="1.2"/>
+<circle cx="0" cy="0" r="3.5" fill="url(#gmo)"/><circle cx="0" cy="0" r="1.4" fill="#1a2018"/>
+</g>
+</svg>
+<div class="flbl" style="font-size:8px;">Mark Only</div>
+</div>
+
+<!-- White knockout -->
+<div class="icard" style="background:#2D7A6B;">
+<svg viewBox="0 0 90 90" width="90" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(45,45)">
+<g opacity=".55"><ellipse cx="0" cy="-28" rx="3.5" ry="9" fill="white" transform="rotate(0)"/><ellipse cx="0" cy="-28" rx="3.5" ry="9" fill="white" transform="rotate(45)"/><ellipse cx="0" cy="-28" rx="3.5" ry="9" fill="white" transform="rotate(90)"/><ellipse cx="0" cy="-28" rx="3.5" ry="9" fill="white" transform="rotate(135)"/><ellipse cx="0" cy="-28" rx="3.5" ry="9" fill="white" transform="rotate(180)"/><ellipse cx="0" cy="-28" rx="3.5" ry="9" fill="white" transform="rotate(225)"/><ellipse cx="0" cy="-28" rx="3.5" ry="9" fill="white" transform="rotate(270)"/><ellipse cx="0" cy="-28" rx="3.5" ry="9" fill="white" transform="rotate(315)"/></g>
+<g opacity=".88"><ellipse cx="0" cy="-18" rx="5.5" ry="11.5" fill="none" stroke="white" stroke-width="1" transform="rotate(0)"/><ellipse cx="0" cy="-18" rx="5.5" ry="11.5" fill="none" stroke="white" stroke-width="1" transform="rotate(45)"/><ellipse cx="0" cy="-18" rx="5.5" ry="11.5" fill="none" stroke="white" stroke-width="1" transform="rotate(90)"/><ellipse cx="0" cy="-18" rx="5.5" ry="11.5" fill="none" stroke="white" stroke-width="1" transform="rotate(135)"/><ellipse cx="0" cy="-18" rx="5.5" ry="11.5" fill="none" stroke="white" stroke-width="1" transform="rotate(180)"/><ellipse cx="0" cy="-18" rx="5.5" ry="11.5" fill="none" stroke="white" stroke-width="1" transform="rotate(225)"/><ellipse cx="0" cy="-18" rx="5.5" ry="11.5" fill="none" stroke="white" stroke-width="1" transform="rotate(270)"/><ellipse cx="0" cy="-18" rx="5.5" ry="11.5" fill="none" stroke="white" stroke-width="1" transform="rotate(315)"/></g>
+<polygon points="-9,-10 0,-19 9,-10" fill="white" opacity=".42"/>
+<polygon points="-12,-6 -5,-16 1,-6" fill="white" opacity=".92"/>
+<polygon points="-1,-6 6,-15 13,-6" fill="white" opacity=".92"/>
+<polygon points="-2,-16.5 0,-19 2,-16.5" fill="white"/>
+<circle cx="0" cy="0" r="3.2" fill="white"/><circle cx="0" cy="0" r="1.3" fill="#2D7A6B"/>
+</g>
+</svg>
+<div class="flbl" style="font-size:8px;">White Knockout</div>
+</div>
+
+<!-- Monochrome stamp -->
+<div class="icard" style="background:#FAF5E8;">
+<svg viewBox="0 0 110 110" width="110" xmlns="http://www.w3.org/2000/svg">
+<circle cx="55" cy="55" r="51" fill="none" stroke="#2D7A6B" stroke-width="2.2"/>
+<circle cx="55" cy="55" r="44" fill="none" stroke="#2D7A6B" stroke-width=".6" stroke-dasharray="2.5 3.5"/>
+<g transform="translate(55,47)">
+<g opacity=".44"><ellipse cx="0" cy="-19" rx="2.5" ry="6" fill="#1A2018" transform="rotate(0)"/><ellipse cx="0" cy="-19" rx="2.5" ry="6" fill="#1A2018" transform="rotate(45)"/><ellipse cx="0" cy="-19" rx="2.5" ry="6" fill="#1A2018" transform="rotate(90)"/><ellipse cx="0" cy="-19" rx="2.5" ry="6" fill="#1A2018" transform="rotate(135)"/><ellipse cx="0" cy="-19" rx="2.5" ry="6" fill="#1A2018" transform="rotate(180)"/><ellipse cx="0" cy="-19" rx="2.5" ry="6" fill="#1A2018" transform="rotate(225)"/><ellipse cx="0" cy="-19" rx="2.5" ry="6" fill="#1A2018" transform="rotate(270)"/><ellipse cx="0" cy="-19" rx="2.5" ry="6" fill="#1A2018" transform="rotate(315)"/></g>
+<g opacity=".82"><ellipse cx="0" cy="-13" rx="4" ry="8" fill="none" stroke="#2D7A6B" stroke-width=".9" transform="rotate(0)"/><ellipse cx="0" cy="-13" rx="4" ry="8" fill="none" stroke="#2D7A6B" stroke-width=".9" transform="rotate(45)"/><ellipse cx="0" cy="-13" rx="4" ry="8" fill="none" stroke="#2D7A6B" stroke-width=".9" transform="rotate(90)"/><ellipse cx="0" cy="-13" rx="4" ry="8" fill="none" stroke="#2D7A6B" stroke-width=".9" transform="rotate(135)"/><ellipse cx="0" cy="-13" rx="4" ry="8" fill="none" stroke="#2D7A6B" stroke-width=".9" transform="rotate(180)"/><ellipse cx="0" cy="-13" rx="4" ry="8" fill="none" stroke="#2D7A6B" stroke-width=".9" transform="rotate(225)"/><ellipse cx="0" cy="-13" rx="4" ry="8" fill="none" stroke="#2D7A6B" stroke-width=".9" transform="rotate(270)"/><ellipse cx="0" cy="-13" rx="4" ry="8" fill="none" stroke="#2D7A6B" stroke-width=".9" transform="rotate(315)"/></g>
+<polygon points="-6,-6 0,-12 6,-6" fill="#2D7A6B" opacity=".58"/>
+<polygon points="-8,-3.5 -3,-9.5 1,-3.5" fill="#1A2018" opacity=".85"/>
+<polygon points="-1,-3.5 3.5,-8.5 8,-3.5" fill="#1A2018" opacity=".85"/>
+<circle cx="0" cy="0" r="2.4" fill="#2D7A6B"/>
+</g>
+<path id="st2" d="M16,55 A39,39 0 0,1 94,55" fill="none"/>
+<text font-family="'Cinzel',serif" font-size="9" fill="#1A2018" letter-spacing="3.5"><textPath href="#st2" startOffset="4%">RISHARA · RETREATS</textPath></text>
+<path id="sb2" d="M18,67 A39,39 0 0,0 92,67" fill="none"/>
+<text font-family="'Cinzel',serif" font-size="7" fill="#2D7A6B" letter-spacing="2.5"><textPath href="#sb2" startOffset="13%">RISHIKESH · INDIA</textPath></text>
+</svg>
+<div class="flbl" style="color:#4a6050;font-size:8px;">Mono Stamp</div>
+</div>
+
+</div><!-- /irow -->
+
+<!-- 04 COLOUR PALETTE -->
+<div class="slbl">04 · Brand Colour Palette</div>
+<div class="pal">
+<div class="sw" style="background:#1A2018;"><div class="swn" style="color:#8DD5C5;">Jungle Night</div><div class="swh" style="color:#4FAF9A;">#1A2018</div></div>
+<div class="sw" style="background:#2D7A6B;"><div class="swn" style="color:white;">Sacred Teal</div><div class="swh" style="color:rgba(255,255,255,.6);">#2D7A6B</div></div>
+<div class="sw" style="background:#4FAF9A;"><div class="swn" style="color:#0d1a14;">Ganga Green</div><div class="swh" style="color:#1a4d40;">#4FAF9A</div></div>
+<div class="sw" style="background:#C9A227;"><div class="swn" style="color:#3a2a06;">Temple Gold</div><div class="swh" style="color:#5a4010;">#C9A227</div></div>
+<div class="sw" style="background:#F0CB5A;"><div class="swn" style="color:#3a2a06;">Sun Gold</div><div class="swh" style="color:#8B6E10;">#F0CB5A</div></div>
+<div class="sw" style="background:#FAF5E8;"><div class="swn" style="color:#5a4a20;">Himalayan Cream</div><div class="swh" style="color:#8B7A50;">#FAF5E8</div></div>
+</div>
+
+<!-- 05 TAGLINES -->
+<div class="slbl">05 · Tagline Options</div>
+<div class="tlpanel">
+<div style="font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.28);">Select the tagline that resonates with your vision</div>
+<div class="tlopts">
+<div class="tlo tlo-rec">
+<div class="tlm">Where the Wild Meets the Sacred</div>
+<div class="tls">Perfect balance of adventure + spirituality — recommended as the primary tagline across all formats</div>
+<div class="tlr">★ Recommended</div>
+</div>
+<div class="tlo">
+<div class="tlm">Find Your Sacred Wild</div>
+<div class="tls">Personal and introspective — ideal for social media campaigns, reels, and stories</div>
+</div>
+<div class="tlo">
+<div class="tlm">Awaken. Wander. Return.</div>
+<div class="tls">Three-word rhythm — excellent for merchandise, tote bags, packaging, and wax seal engravings</div>
+</div>
+<div class="tlo">
+<div class="tlm">Rooted in the Himalayas. Open to the Soul.</div>
+<div class="tls">Premium long form — ideal for brochure covers, website hero banners, and email campaign headers</div>
+</div>
+</div>
+</div>
+
+<!-- 06 TYPOGRAPHY -->
+<div class="slbl">06 · Brand Typography</div>
+<div class="typanel">
+<div>
+<div style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.26);margin-bottom:10px;">Display / Wordmark</div>
+<div style="font-family:'Cinzel Decorative',serif;font-size:28px;font-weight:700;background:linear-gradient(135deg,#F0CB5A,#C9A227,#8B6E10);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.2;">Cinzel Decorative</div>
+<div class="tymeta">Brand name · Cover headlines · Primary wordmark</div>
+<div style="font-family:'Cinzel',serif;font-size:14px;color:rgba(255,255,255,.36);margin-top:14px;letter-spacing:.22em;">CINZEL REGULAR</div>
+<div class="tymeta">Sub-headings · Navigation · Day labels · Section tags</div>
+</div>
+<div>
+<div style="font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.26);margin-bottom:10px;">Body / Accent</div>
+<div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;font-weight:300;color:#8DD5C5;line-height:1.5;">"The Himalayan dawn<br>breaks over the Ganga..."</div>
+<div class="tymeta">Cormorant Garamond · Body copy · Quotes · Captions</div>
+<div style="font-family:'Raleway',sans-serif;font-size:13px;color:rgba(255,255,255,.38);margin-top:14px;font-weight:300;letter-spacing:.1em;">Raleway Light — UI & Information</div>
+<div class="tymeta">Contact details · Pricing · App UI · Descriptions</div>
+</div>
+</div>
+
+<!-- 07 USAGE -->
+<div class="slbl">07 · Usage Guidelines</div>
+<div class="ugrid">
+<div class="ucard">
+<div class="utitle">Do ✓</div>
+<div class="udesc">Use gold gradient text exclusively on dark or teal backgrounds<br>Maintain 1× emblem height as clear space around the logo on all sides<br>Use Cinzel Decorative for the RISHARA wordmark at all sizes<br>Keep the mandala emblem and wordmark proportionally locked together<br>Use the Horizontal Lockup for landscape/banner placements</div>
+</div>
+<div class="ucard">
+<div class="utitle">Don't ✗</div>
+<div class="udesc">Don't place gold text on light cream without a teal or dark backing<br>Don't use the logo below 80px wide on digital, 20mm on print<br>Don't separate RISHARA from RETREATS without explicit layout approval<br>Don't substitute solid black for the wordmark — always use Jungle Night #1A2018<br>Don't rotate, skew, or distort the mandala emblem</div>
+</div>
+<div class="ucard">
+<div class="utitle">Social Media</div>
+<div class="udesc">Profile picture: Square app icon (dark background)<br>Story / Reel header: Horizontal lockup on teal<br>Post watermark: Mark only, bottom-right corner, 30% opacity<br>Highlight cover icons: Circular badge stamp<br>Mandala element as decorative corner motif on posts</div>
+</div>
+<div class="ucard">
+<div class="utitle">Print & Merchandise</div>
+<div class="udesc">Brochure cover: Primary logo on dark background<br>Inside brochure pages: Light / cream version<br>Tote bags, t-shirts, caps: Monochrome stamp version<br>Letterhead & stationery: Horizontal lockup on cream<br>Wax seal: Mark only emblem (vector)<br>Signage: Teal background version</div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div style="background:#060f0c;border-top:0.5px solid rgba(201,162,39,0.12);padding:24px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;">
+  <div style="width:30px;height:1px;background:linear-gradient(90deg,transparent,#C9A227,transparent);margin-bottom:4px;"></div>
+  <div style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:rgba(255,255,255,0.45);letter-spacing:0.06em;">
+    Designed &amp; Crafted with Love by <span style="color:#C9A227;font-style:normal;font-weight:600;font-family:'Cinzel',serif;letter-spacing:0.12em;">Acute.Circle</span>
+  </div>
+  <div style="font-family:'Josefin Sans',sans-serif;font-size:8px;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.2);">
+    All Copyright &amp; Trademarks Reserved &nbsp;·&nbsp; &copy; Acute.Circle 2028
+  </div>
+</div>
+
+</div><!-- /wrap -->
+</body>
+</html>
